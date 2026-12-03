@@ -206,7 +206,7 @@ export const Msg$isLoadCircuit = (value) => value instanceof LoadCircuit;
 
 const default_code = "fn draw(shape_slider: Int) -> List(Path) {\n  [Path(Line(Point(0, 0), Point(100, 100)), 0, 10, 2)]\n}\n";
 
-export const public_url = "";
+export const public_url = "https://fallen06.github.io/apex-animator/";
 
 export const include_app_in_gallery = false;
 
@@ -1389,10 +1389,10 @@ export function main() {
       "Pattern match failed, no pattern matched the value.",
       {
         value: $,
-        start: 15439,
-        end: 15488,
-        pattern_start: 15450,
-        pattern_end: 15455
+        start: 15480,
+        end: 15529,
+        pattern_start: 15491,
+        pattern_end: 15496
       }
     )
   }
